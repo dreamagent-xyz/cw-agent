@@ -11,7 +11,7 @@ Install AntiGravity CLI using its [official CLI documentation](https://antigravi
 ## 2. Install runtime dependencies
 
 ```bash
-sudo git clone https://github.com/vikrant-project/cw-agent.git /opt/coding-workshop
+sudo git clone https://github.com/dreamagent-xyz/cw-agent.git /opt/coding-workshop
 cd /opt/coding-workshop/whatsapp
 npm ci --ignore-scripts
 

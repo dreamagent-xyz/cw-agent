@@ -6,7 +6,7 @@
 
 CW Agent turns messages into a concrete goal, a suitable specialist team, native artifacts and an evidence-backed review. It uses existing authenticated AntiGravity CLI profiles, a durable queue and isolated execution environments. Users can work from the portal or their own WhatsApp “Message yourself” conversation.
 
-[Project website](https://vikrant-project.github.io/cw-agent/) · [Deployment guide](docs/DEPLOYMENT.md) · [Architecture](docs/ARCHITECTURE.md) · [Capabilities](docs/CAPABILITIES.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
+[Project website](https://dreamagent-xyz.github.io/cw-agent/) · [Deployment guide](docs/DEPLOYMENT.md) · [Architecture](docs/ARCHITECTURE.md) · [Capabilities](docs/CAPABILITIES.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 ## From a message to a reviewed result
 
@@ -53,7 +53,7 @@ The ten account slots have baseline roles: intake, research, architect, backend,
 This is a Linux service stack with systemd, bubblewrap, network namespaces, PHP/PDO SQLite, Python, Node, Caddy, Playwright and an authenticated AntiGravity CLI. It requires operator setup; it is not a one-click hosted product.
 
 ```bash
-sudo git clone https://github.com/vikrant-project/cw-agent.git /opt/coding-workshop
+sudo git clone https://github.com/dreamagent-xyz/cw-agent.git /opt/coding-workshop
 cd /opt/coding-workshop
 # Install prerequisites and configure the existing model profiles first.
 # Replace YOUR_PUBLIC_HOST and certificate locations in Caddyfile.
